@@ -1,0 +1,38 @@
+/* Default light theme colors (using CSS variables) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222222;
+  --button-bg: #222222;
+  --button-text: #ffffff;
+}
+
+/* When the dark theme is active, override variables */
+.dark-theme {
+  --bg-color: #222222;
+  --text-color: #ffffff;
+  --button-bg: #ffffff;
+  --button-text: #222222;
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.4s, color 0.4s;
+}
+.container{
+    text-align: center;
+}
+button{
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 5px;
+}
